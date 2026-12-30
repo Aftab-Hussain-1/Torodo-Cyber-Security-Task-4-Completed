@@ -1,0 +1,42 @@
+program,part,version,warning,problem,fixed_version,used_in_attacks,internet,score,priority,owner,due_date,ticket
+booking-web,kav-parse,2.4.0-rc.2,OPA-2026-0102,Prototype pollution in kav-parse leads to remote code execution,2.4.0,yes,yes,9.8,P1,Web team,2026-11-09,open ticket VUL-1001
+booking-web,pex-auth,4.1.0,OPA-2026-0116,Authentication bypass in pex-auth session refresh,4.1.2,yes,yes,8.8,P1,Web team,2026-12-08,new
+booking-web,bha-crypt,0.3.6,OPA-2026-0546,Path traversal in bha-crypt,1.0.0,yes,yes,7.8,P1,Web team,2026-12-08,new
+booking-api,simdiff,0.13.3,OPA-2026-0571,Prototype pollution in simdiff,0.14,no,yes,9.9,P2,Platform team,2026-12-31,new
+booking-web,mun-form,4.1.0,OPA-2026-0460,Regular expression denial of service in mun-form,4.1.1,no,yes,9.9,P2,Web team,2026-12-31,new
+booking-web,tal-fmt,3.1.0,OPA-2026-0455,Command injection in tal-fmt,none,no,yes,9.9,P2,Web team,2026-12-31,new
+booking-web,yam-form,2.0.0,OPA-2026-0448,Improper certificate validation in yam-form,2.1.1,no,yes,9.9,P2,Web team,2026-12-31,new
+booking-api,dhohttp,1.5.1,OPA-2026-0609,Timing side channel in dhohttp,1.5.4,no,yes,9.8,P2,Platform team,2026-12-31,new
+booking-api,tal-sms,4.12.4,OPA-2026-0565,Path traversal in tal-sms,none,no,yes,8.8,P2,Platform team,2026-12-31,new
+booking-web,gol-queue,2.4.0,OPA-2026-0498,Unsafe deserialisation in gol-queue,2.4.1,no,yes,8.8,P2,Web team,2026-09-01,open ticket VUL-1014
+booking-web,osh-cors,2.0.7,OPA-2026-0530,Cross-site scripting in osh-cors,none,no,yes,8.8,P2,Web team,2026-12-31,new
+booking-api,nar-mail,1.6.1,OPA-2026-0598,Header injection in nar-mail,1.6.2,no,yes,8.1,P2,Platform team,2026-12-31,new
+booking-web,bha-hub,6.1.0,OPA-2026-0414,Path traversal in bha-hub,6.1.2,no,yes,8.1,P2,Web team,2026-12-31,new
+booking-web,bha-pdf,4.0.1,SEC-2026-116,Prototype pollution in bha-pdf,4.1.0,no,yes,8.1,P2,Web team,2026-12-31,new
+booking-web,tup-jwt,1.8.2,OPA-2026-0105,Signature bypass in tup-jwt with crafted key IDs,1.8.3,no,yes,8.1,P2,Web team,2026-12-31,new
+booking-web,tup-jwt,2.2.0,OPA-2026-0105,Signature bypass in tup-jwt with crafted key IDs,2.2.1,no,yes,8.1,P2,Web team,2026-12-31,new
+booking-api,daplog,0.10,OPA-2026-0622,Path traversal in daplog,0.12.4,no,yes,7.8,P2,Platform team,2026-12-31,new
+booking-api,kav-pdf,3.1rc1,OPA-2026-0203,Code execution via crafted PDF in kav-pdf,3.1,no,yes,7.8,P2,Platform team,2026-11-11,open ticket VUL-1002
+booking-web,bha-time,0.6.3,OPA-2026-0433,Timing side channel in bha-time,0.7.0,no,yes,7.8,P2,Web team,2026-12-31,new
+booking-web,cor-md,3.1.0,OPA-2026-0472,Cross-site scripting in cor-md,3.2.0,no,yes,7.8,P2,Web team,2026-12-31,new
+booking-web,fen-xml,0.9.1,OPA-2026-0110,XML external entity expansion in fen-xml,0.9.3,no,yes,7.5,P2,Web team,2026-12-31,new
+booking-web,nar-auth,0.6.0,OPA-2026-0418,Prototype pollution in nar-auth,1.2.2,no,yes,7.5,P2,Web team,2026-09-24,open ticket VUL-1011
+booking-web,pol-upload,2.2.0,OPA-2026-0107,Path traversal in pol-upload file names,2.5.0,no,yes,7.3,P2,Web team,,exception active (VUL-1005)
+booking-api,dapparse,0.2.5,OPA-2026-0582,Use after free in dapparse,0.2.6,no,yes,7.2,P2,Platform team,2026-12-31,new
+booking-web,bha-time,0.6.3,OPA-2026-0458,Out-of-bounds read in bha-time,0.7.0,no,yes,7.2,P2,Web team,2026-12-31,new
+booking-api,bha-http,3.3.2,OPA-2026-0600,Unsafe deserialisation in bha-http,3.4,no,yes,,P2,Platform team,2026-12-31,new
+booking-api,dhoretry,0.12.post1,OPA-2026-0578,Out-of-bounds read in dhoretry,0.12.1,no,yes,6.5,P3,Platform team,2027-03-01,new
+booking-api,halparse,4.6.1,OPA-2026-0635,Path traversal in halparse,none,no,yes,6.5,P3,Platform team,2027-03-01,new
+booking-web,ira-crypt,3.2.6,OPA-2026-0404,Timing side channel in ira-crypt,4.0.0,no,yes,6.5,P2,Web team,2026-12-31,new
+booking-web,sab-socket,6.2.0,OPA-2026-0118,Message spoofing in sab-socket,6.2.3,no,yes,6.5,P3,Web team,2027-03-01,new
+booking-api,daplog,0.10,OPA-2026-0641,Use after free in daplog,0.12.4,no,yes,6.1,P3,Platform team,2027-03-01,new
+booking-api,firdiff,2.3.0,SEC-2026-122,XML external entity expansion in firdiff,2.4.2,no,yes,6.1,P3,Platform team,2027-03-01,new
+booking-web,cor-tmpl,2.0.1,OPA-2026-0500,Out-of-bounds read in cor-tmpl,2.0.2,no,yes,6.1,P3,Web team,2027-03-01,new
+booking-web,lum-sanitize,1.4.2,OPA-2026-0109,Sanitiser bypass with nested SVG in lum-sanitize,1.5.0,no,yes,6.1,P3,Web team,2027-03-01,new
+booking-web,mel-fmt,v1.9.4,OPA-2026-0103,Cross-site scripting in mel-fmt HTML output,1.10.0,no,yes,6.1,P3,Web team,2027-03-01,new
+booking-web,bha-pdf,4.0.1,OPA-2026-0533,Use after free in bha-pdf,4.1.0,no,yes,5.4,P3,Web team,2027-03-01,new
+booking-web,kel-log,3.3.0,OPA-2026-0113,Log injection in kel-log,3.3.2,no,yes,5.3,P3,Web team,2027-03-01,new
+booking-api,dap-md,0.2.1,OPA-2026-0619,Header injection in dap-md,0.7.0,no,yes,4.7,P3,Platform team,2027-03-01,new
+booking-web,dap-json,3.5.3,OPA-2026-0486,Cross-site scripting in dap-json,none,no,yes,4.7,P3,Web team,2027-03-01,new
+booking-api,halparse,4.6.1,OPA-2026-0620,Timing side channel in halparse,none,no,yes,2.4,P2,Platform team,2026-12-31,new
+booking-web,jum-cors,1.2.1,OPA-2026-0519,Improper certificate validation in jum-cors,1.2.3,no,yes,2.4,P3,Web team,2027-03-01,new
